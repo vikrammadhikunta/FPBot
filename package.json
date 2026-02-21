@@ -1,0 +1,17 @@
+{
+  "name": "fp_bot",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@google/genai": "^1.42.0",
+    "@openrouter/sdk": "^0.8.0",
+    "dotenv": "^17.3.1"
+  }
+}
